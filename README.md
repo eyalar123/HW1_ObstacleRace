@@ -6,6 +6,13 @@ An obstacle-avoidance racing game for Android (Kotlin).
 Drive on a five-lane road, avoid the rocks, collect coins and get into the top ten.
 This is the continuation of HW1. The HW1 version is kept in the [`hw1` branch](https://github.com/eyalar123/HW1_ObstacleRace/tree/hw1), and its video is in [demo/gameplay.mp4](demo/gameplay.mp4).
 
+## Demo video
+
+[![Gameplay demo](demo/gameplay_hw2.gif)](demo/gameplay_hw2.mp4)
+
+The preview above plays automatically. Full video: [demo/gameplay_hw2.mp4](demo/gameplay_hw2.mp4).
+It shows the menu, a game in the fast buttons mode, and the high scores screen with the map.
+
 | Menu | Buttons mode | Sensor mode | High scores |
 |---|---|---|---|
 | ![Menu](screenshots/menu.png) | ![Buttons mode](screenshots/buttons.png) | ![Sensor mode](screenshots/sensors.png) | ![High scores](screenshots/scores.png) |
@@ -46,6 +53,3 @@ The location permission is optional: without it the game works as usual, and the
 - `ui/ScoresTableFragment.kt`, `ui/ScoresMapFragment.kt` – the two fragments. They communicate only through `ScoresActivity`.
 - The map is OpenStreetMap, through the [osmdroid](https://github.com/osmdroid/osmdroid) library, so the project runs without an API key.
 - Unit tests for the game rules and the tilt detection are in `app/src/test`.
-
-## Demo video
-_Will be added here_
