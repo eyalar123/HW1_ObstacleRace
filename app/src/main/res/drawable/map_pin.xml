@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="36dp"
+    android:height="44dp"
+    android:viewportWidth="36"
+    android:viewportHeight="44">
+    <path
+        android:fillColor="@color/button_pink"
+        android:pathData="M18,43 C14,34 4,27 4,16 A14,14 0,1 1,32 16 C32,27 22,34 18,43 Z"
+        android:strokeColor="@color/white"
+        android:strokeWidth="1.5" />
+    <path android:fillColor="@color/white" android:pathData="M18,16m-5,0a5,5 0,1 1,10 0a5,5 0,1 1,-10 0" />
+</vector>

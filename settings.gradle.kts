@@ -22,5 +22,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "HW1_ObstacleRace"
+rootProject.name = "HW2_ObstacleRace"
 include(":app")

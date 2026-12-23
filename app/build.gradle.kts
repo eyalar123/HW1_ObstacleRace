@@ -3,13 +3,13 @@ plugins {
 }
 
 android {
-    namespace = "com.eyalkalmanovich.hw1"
+    namespace = "com.eyalkalmanovich.hw2"
     compileSdk {
         version = release(37)
     }
 
     defaultConfig {
-        applicationId = "com.eyalkalmanovich.hw1"
+        applicationId = "com.eyalkalmanovich.hw2"
         minSdk = 26
         targetSdk = 37
         versionCode = 1
@@ -38,4 +38,6 @@ dependencies {
     implementation(libs.androidx.constraintlayout)
     implementation(libs.androidx.core.ktx)
     implementation(libs.material)
+    implementation(libs.osmdroid)
+    testImplementation(libs.junit)
 }

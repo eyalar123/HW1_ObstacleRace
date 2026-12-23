@@ -1,9 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
-    <color name="grass">#FF4E8A2E</color>
+    <color name="grass">#FF3F7325</color>
     <color name="asphalt">#FF3A3A3A</color>
     <color name="lane_line">#CCFFFFFF</color>
     <color name="button_pink">#FFD81B60</color>
+    <color name="gold">#FFFFC928</color>
+    <color name="text_dark">#FF212121</color>
+    <color name="row_selected">#FFFFE9A8</color>
 </resources>
