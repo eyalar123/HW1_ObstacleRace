@@ -10,8 +10,8 @@ This is the continuation of HW1. The HW1 version is kept in the [`hw1` branch](h
 
 [![Gameplay demo](demo/gameplay_hw2.gif)](demo/gameplay_hw2.mp4)
 
-The preview above plays automatically. Full video: [demo/gameplay_hw2.mp4](demo/gameplay_hw2.mp4).
-It shows the menu, a game in the fast buttons mode, and the high scores screen with the map.
+The preview above plays automatically, without sound. Full video with sound: [demo/gameplay_hw2.mp4](demo/gameplay_hw2.mp4).
+It shows the high scores screen with the map, the menu, and a game in the fast buttons mode with coins and crashes.
 
 | Menu | Buttons mode | Sensor mode | High scores |
 |---|---|---|---|
